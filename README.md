@@ -25,6 +25,38 @@ A comprehensive EdTech solution designed specifically for the **Netaji Subhash T
 ## 🔒 Security
 The platform utilizes **Supabase Row Level Security (RLS)** to ensure that student data is protected. Access to study materials and live classes is restricted to approved students only.
 
+## Run locally
+
+### Prerequisites
+
+- Node.js and npm
+- A Supabase project configured for the application
+
+Install dependencies and start the Vite development server:
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL printed by Vite. To verify a production build:
+
+```bash
+npm run build
+npm run preview
+```
+
+The current Supabase URL and publishable client key are defined in `supabase.ts`, rather than loaded from environment variables. Before running a local copy, verify that the client is configured for a Supabase project you control. Never place a Supabase service-role key in browser-side code. Review and configure database tables and access policies in your own Supabase project before using real student data.
+
+## Repository contents
+
+- `pages/` and `components/`: application routes and UI
+- `supabase.ts`: Supabase client initialization
+- `schema.sql`: database setup file (review its contents before applying)
+- `vercel.json`: single-page application rewrite configuration
+
+The repository does not currently include a lockfile, automated test suite, or screenshots. Feature descriptions above reflect the README and application structure; confirm the database setup and role/access behavior against a configured Supabase instance before deployment.
+
 ## 📞 Contact Information
 - **Phone**: +91 9832878993 / +91 8101321954
 - **WhatsApp**: 9339958434
